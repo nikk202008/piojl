@@ -1,0 +1,40 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Rose For You 🌹</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;500&display=swap" rel="stylesheet">
+</head>
+<body onclick="startExperience()">
+
+<audio id="music" src="music.mp3" loop></audio>
+
+<div class="bg"></div>
+<div id="petals"></div>
+
+<div class="screen active" id="s1">
+  <p class="tap">Tap to open</p>
+</div>
+
+<div class="screen" id="s2">
+  <h1>Hey Beautiful 🌹</h1>
+  <button onclick="next(3)">Next</button>
+</div>
+
+<div class="screen" id="s3">
+  <h1>You Make My World Bloom 💖</h1>
+  <input type="text" id="name" placeholder="Enter her name">
+  <button onclick="next(4)">Reveal</button>
+</div>
+
+<div class="screen" id="s4">
+  <h1 id="finalText"></h1>
+  <p class="msg">Forever & Always 💞</p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
